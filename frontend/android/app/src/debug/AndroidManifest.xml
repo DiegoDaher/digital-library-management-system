@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The INTERNET permission is required for development and for calling
+         the local AdonisJS API (http://10.0.2.2:3333/api from the emulator). -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Cleartext HTTP is allowed ONLY in debug builds to reach the local API.
+         Release builds must use HTTPS. -->
+    <application android:usesCleartextTraffic="true"/>
+</manifest>
